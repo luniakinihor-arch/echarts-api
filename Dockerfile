@@ -1,4 +1,6 @@
 FROM node:22
+ENV NODE_OPTIONS="--max-old-space-size=768"
+
 WORKDIR /app
 
 COPY package*.json ./
